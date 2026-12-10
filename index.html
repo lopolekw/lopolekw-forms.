@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOPOLEKW — Заявки</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;padding:25px 15px;
+  font-family:Arial,sans-serif;
+  background:#101018;color:white;
+}
+main{
+  max-width:520px;margin:auto;
+  background:#1b1b29;padding:25px;
+  border-radius:18px;
+}
+h1{text-align:center;color:#d9a0ff}
+p{text-align:center;color:#bbb}
+label{display:block;margin-top:17px}
+input,select,textarea{
+  width:100%;padding:13px;margin-top:7px;
+  border:1px solid #555;border-radius:9px;
+  background:#29293a;color:white;font-size:16px;
+}
+button{
+  width:100%;padding:15px;margin-top:22px;
+  background:#a855f7;color:white;border:0;
+  border-radius:10px;font-size:17px;font-weight:bold;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>LOPOLEKW</h1>
+<p>Заявки и анкеты игроков сервера</p>
+
+<form action="https://formsubmit.co/lopolekw.support@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Новая заявка LOPOLEKW">
+<input type="hidden" name="_captcha" value="false">
+
+<label>Тип анкеты</label>
+<select name="Тип анкеты" required>
+<option value="">Выбери вариант</option>
+<option>Заявка на вступление</option>
+<option>Анкета игрока</option>
+<option>Заявка на должность</option>
+</select>
+
+<label>Ник Minecraft</label>
+<input name="Ник Minecraft" required placeholder="Твой игровой ник">
+
+<label>Возраст</label>
+<input type="number" name="Возраст" min="1" max="99" required>
+
+<label>Telegram username (обязательно)</label>
+<input name="Telegram" required
+placeholder="@username"
+pattern="@[A-Za-z0-9_]{5,32}"
+title="Укажи Telegram username в формате @username">
+
+<label>Опыт игры в Minecraft</label>
+<textarea name="Опыт" rows="3" required></textarea>
+
+<label>Почему хочешь попасть на LOPOLEKW?</label>
+<textarea name="Причина" rows="4" required></textarea>
+
+<button type="submit">Отправить заявку</button>
+</form>
+</main>
+</body>
+</html>
